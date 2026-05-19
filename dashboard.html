@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - Lionix LLP Portal</title>
+
+    <!-- External Fonts and Icons -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Local CSS Files -->
+    <link rel="stylesheet" href="css/global.css" />
+
+    <!-- Setup Tailwind Colors (Updated to Enterprise Trust Blue) -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ['"Plus Jakarta Sans"', "sans-serif"] },
+            colors: {
+              lionix: {
+                50: "#eff6ff",
+                100: "#dbeafe",
+                400: "#60a5fa",
+                500: "#3b82f6",
+                600: "#2563eb",
+                700: "#1d4ed8",
+                800: "#1e40af",
+                900: "#1e3a8a",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-slate-100 text-slate-800 font-sans antialiased flex flex-col min-h-screen"
+  >
+    <!-- Navbar Container -->
+    <div id="navbar"></div>
+
+    <!-- Dashboard Main Area -->
+    <main class="flex-grow pb-20 pt-20">
+      <!-- Top bar specific to dashboard (Now uses dark trust blue bg-lionix-900) -->
+      <div
+        class="bg-lionix-900 text-white py-12 px-4 sm:px-6 lg:px-8 border-b border-lionix-800 shadow-lg"
+      >
+        <div
+          class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center"
+        >
+          <div class="animate-fade-in-up">
+            <h1 class="text-3xl font-bold" id="dash-greeting">Welcome, User</h1>
+            <p
+              class="text-lionix-100 mt-2 font-medium tracking-wide"
+              id="dash-subtitle"
+            >
+              Overview
+            </p>
+          </div>
+          <div
+            class="mt-4 md:mt-0 bg-lionix-800/80 backdrop-blur-sm rounded-xl p-4 text-sm flex items-center space-x-6 border border-white/10 animate-fade-in-up"
+            style="animation-delay: 0.1s"
+          >
+            <div class="flex items-center">
+              <i class="fas fa-clock text-lionix-400 text-lg mr-3"></i>
+              <span id="live-time" class="font-bold tracking-wider">00:00</span>
+            </div>
+            <div class="border-l border-lionix-600 pl-6 flex items-center">
+              <i class="fas fa-calendar-alt text-lionix-400 text-lg mr-3"></i>
+              <span id="live-date" class="font-medium">Date</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dashboard Content Area (Dynamically injected via JS) -->
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-10"
+        id="dashboard-content"
+      >
+        <!-- Content populates here -->
+      </div>
+    </main>
+
+    <!-- Footer Container -->
+    <div id="footer"></div>
+
+    <!-- Local JS Files -->
+    <script src="js/navbar.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>

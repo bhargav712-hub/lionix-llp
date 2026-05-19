@@ -1,0 +1,83 @@
+/* =========================================================
+   FILE: css/global.css
+   Global utilities, animations, and scrollbars for Lionix
+   ========================================================= */
+
+/* 1. Custom Modern Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f8fafc; /* Tailwind slate-50 */
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1; /* Tailwind slate-300 */
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8; /* Tailwind slate-400 */
+}
+
+/* 2. Page Load Animations */
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 3. Simple Fade for Dashboard Tabs */
+.fade-in {
+  animation: simpleFade 0.4s ease-in forwards;
+}
+
+@keyframes simpleFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* 4. Floating Widget Animation (For Chat/Call Buttons) */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.floating-widget {
+  animation: float 3.5s ease-in-out infinite;
+}
+
+/* 5. Base Utility Fixes */
+html,
+body {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  /* Prevent text selection highlighting outside of desired areas */
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* 6. Dashboard specific utility */
+.dashboard-table-container::-webkit-scrollbar {
+  height: 6px;
+}
+.dashboard-table-container::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 3px;
+}

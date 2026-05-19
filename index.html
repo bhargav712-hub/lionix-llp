@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lionix LLP - Enterprise Solutions</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ['"Plus Jakarta Sans"', "sans-serif"] },
+            colors: {
+              lionix: {
+                50: "#eff6ff",
+                100: "#dbeafe",
+                400: "#60a5fa",
+                500: "#3b82f6",
+                600: "#2563eb",
+                700: "#1d4ed8",
+                800: "#1e40af",
+                900: "#1e3a8a",
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <style>
+      /* Keep the 3D canvas perfectly mapped beneath the absolute container dimensions */
+      #canvas-container {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-[#0A1121] text-slate-800 font-sans antialiased overflow-x-hidden selection:bg-lionix-500 selection:text-white flex flex-col min-h-screen"
+  >
+    <div id="navbar"></div>
+
+    <main id="main-content" class="flex-grow">
+      <section
+        class="relative min-h-screen w-full flex items-center justify-center overflow-hidden bg-[#0A1121] py-28 md:py-36"
+      >
+        <div
+          id="canvas-container"
+          class="absolute inset-0 w-full h-full opacity-50 z-0 pointer-events-auto"
+        ></div>
+
+        <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+          <div
+            class="inline-block px-6 py-2 rounded-full bg-white/5 border border-white/10 mb-8 backdrop-blur-md animate-fade-in-up"
+          >
+            <span
+              class="text-slate-300 text-xs md:text-sm font-semibold tracking-widest uppercase"
+            >
+              Innovating the Future in Bangalore
+            </span>
+          </div>
+
+          <h1
+            class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-tight tracking-tight animate-fade-in-up"
+            style="animation-delay: 0.1s"
+          >
+            Empowering Your <br class="hidden sm:inline" />
+            <span class="text-white">Digital Transformation</span>
+          </h1>
+
+          <p
+            class="text-base sm:text-lg md:text-xl text-slate-300 mb-12 max-w-2xl mx-auto font-light leading-relaxed animate-fade-in-up"
+            style="animation-delay: 0.2s"
+          >
+            LIONIX LLP delivers cutting-edge ERP, modern workspaces, and
+            enterprise solutions tailored for global scale.
+          </p>
+
+          <div
+            class="flex flex-col sm:flex-row items-center justify-center gap-5 animate-fade-in-up"
+            style="animation-delay: 0.3s"
+          >
+            <a
+              href="services.html"
+              class="px-8 py-4 bg-lionix-600 hover:bg-lionix-500 text-white rounded-full font-bold text-lg transition-all transform hover:-translate-y-1 shadow-[0_4px_20px_rgba(37,99,235,0.3)] hover:shadow-[0_6px_25px_rgba(37,99,235,0.5)] w-full sm:w-auto text-center"
+            >
+              Explore Services
+            </a>
+            <a
+              href="contact.html"
+              class="px-8 py-4 bg-[#141C2F] hover:bg-[#1E293B] text-white border border-slate-700 rounded-full font-bold text-lg transition-all transform hover:-translate-y-1 w-full sm:w-auto text-center"
+            >
+              Get In Touch
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-16 bg-white border-b border-slate-100 relative z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div
+              class="p-4 transform hover:-translate-y-1 transition duration-300"
+            >
+              <h2 class="text-4xl font-extrabold text-lionix-600 mb-2">50+</h2>
+              <p class="text-slate-500 font-medium">Projects Delivered</p>
+            </div>
+            <div
+              class="p-4 transform hover:-translate-y-1 transition duration-300"
+            >
+              <h2 class="text-4xl font-extrabold text-lionix-600 mb-2">20+</h2>
+              <p class="text-slate-500 font-medium">Business Clients</p>
+            </div>
+            <div
+              class="p-4 transform hover:-translate-y-1 transition duration-300"
+            >
+              <h2 class="text-4xl font-extrabold text-lionix-600 mb-2">99%</h2>
+              <p class="text-slate-500 font-medium">Client Satisfaction</p>
+            </div>
+            <div
+              class="p-4 transform hover:-translate-y-1 transition duration-300"
+            >
+              <h2 class="text-4xl font-extrabold text-lionix-600 mb-2">24/7</h2>
+              <p class="text-slate-500 font-medium">Technical Support</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-24 bg-slate-50 relative z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="relative group">
+              <div
+                class="absolute inset-0 bg-lionix-500 rounded-3xl transform translate-x-4 translate-y-4 transition-transform group-hover:translate-x-2 group-hover:translate-y-2 opacity-20"
+              ></div>
+              <img
+                src="https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                alt="Why Choose Us"
+                class="relative rounded-3xl shadow-2xl w-full object-cover"
+              />
+            </div>
+            <div>
+              <span
+                class="text-lionix-600 font-bold tracking-wider uppercase text-sm mb-2 block"
+                >Why Choose Us</span
+              >
+              <h2 class="text-4xl font-bold text-slate-900 mb-6 leading-tight">
+                Delivering Reliable and Scalable Solutions
+              </h2>
+              <p class="text-slate-600 text-lg mb-8 leading-relaxed">
+                We combine innovation, strategy, and technical expertise to
+                build solutions that create measurable business impact.
+              </p>
+              <ul class="space-y-4">
+                <li class="flex items-center text-slate-700 font-medium">
+                  <i
+                    class="fas fa-check-circle text-lionix-500 text-xl mr-3"
+                  ></i>
+                  Scalable Architecture
+                </li>
+                <li class="flex items-center text-slate-700 font-medium">
+                  <i
+                    class="fas fa-check-circle text-lionix-500 text-xl mr-3"
+                  ></i>
+                  Secure Development Practices
+                </li>
+                <li class="flex items-center text-slate-700 font-medium">
+                  <i
+                    class="fas fa-check-circle text-lionix-500 text-xl mr-3"
+                  ></i>
+                  Modern UI/UX Design
+                </li>
+                <li class="flex items-center text-slate-700 font-medium">
+                  <i
+                    class="fas fa-check-circle text-lionix-500 text-xl mr-3"
+                  ></i>
+                  Dedicated Technical Support
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="py-24 bg-[#0A1121] text-center relative overflow-hidden z-20 border-t border-slate-900/40"
+      >
+        <div
+          class="absolute inset-0 opacity-5 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"
+        ></div>
+        <div class="relative z-10 max-w-3xl mx-auto px-4">
+          <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+            Want to Build the Future With Us?
+          </h2>
+          <p
+            class="text-base sm:text-lg md:text-xl text-slate-400 mb-10 leading-relaxed"
+          >
+            Join our growing team and work on innovative technology solutions
+            that change how enterprises operate.
+          </p>
+          <a
+            href="careers.html"
+            class="px-8 py-4 bg-white text-lionix-600 hover:bg-slate-50 rounded-full font-bold text-lg transition-all shadow-xl inline-block transform hover:-translate-y-1"
+          >
+            View Open Careers
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/animation.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const container = document.getElementById("canvas-container");
+        if (!container) return;
+
+        // Setup Scene
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(
+          75,
+          window.innerWidth / window.innerHeight,
+          0.1,
+          1000,
+        );
+        const renderer = new THREE.WebGLRenderer({
+          alpha: true,
+          antialias: true,
+        });
+
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.setPixelRatio(window.devicePixelRatio);
+        container.appendChild(renderer.domElement);
+
+        // Create Network Particles
+        const geometry = new THREE.BufferGeometry();
+        const particlesCount = 400;
+        const posArray = new Float32Array(particlesCount * 3);
+
+        for (let i = 0; i < particlesCount * 3; i++) {
+          posArray[i] = (Math.random() - 0.5) * 20;
+        }
+
+        geometry.setAttribute(
+          "position",
+          new THREE.BufferAttribute(posArray, 3),
+        );
+
+        // Particle Material (Updated from Teal to Trust Blue)
+        const material = new THREE.PointsMaterial({
+          size: 0.04,
+          color: 0x3b82f6, // lionix-500 Blue
+          transparent: true,
+          opacity: 0.8,
+          blending: THREE.AdditiveBlending,
+        });
+
+        const particlesMesh = new THREE.Points(geometry, material);
+        scene.add(particlesMesh);
+
+        // Connect Lines (Updated from Teal to Deep Trust Blue)
+        const lineMaterial = new THREE.LineBasicMaterial({
+          color: 0x1d4ed8, // lionix-700 Blue
+          transparent: true,
+          opacity: 0.15,
+        });
+        const lineGeometry = new THREE.BufferGeometry();
+        lineGeometry.setAttribute(
+          "position",
+          new THREE.BufferAttribute(posArray, 3),
+        );
+        const linesMesh = new THREE.LineSegments(lineGeometry, lineMaterial);
+        scene.add(linesMesh);
+
+        camera.position.z = 5;
+
+        // Mouse Interaction
+        let mouseX = 0;
+        let mouseY = 0;
+
+        document.addEventListener("mousemove", (event) => {
+          mouseX = (event.clientX - window.innerWidth / 2) * 0.0005;
+          mouseY = (event.clientY - window.innerHeight / 2) * 0.0005;
+        });
+
+        const clock = new THREE.Clock();
+
+        // Animation Loop
+        function animate() {
+          requestAnimationFrame(animate);
+          const elapsedTime = clock.getElapsedTime();
+
+          // Slow ambient rotation
+          particlesMesh.rotation.y += 0.0005;
+          particlesMesh.rotation.x += 0.0002;
+          linesMesh.rotation.y += 0.0005;
+          linesMesh.rotation.x += 0.0002;
+
+          // Mouse follow rotation
+          particlesMesh.rotation.y +=
+            0.05 * (mouseX - particlesMesh.rotation.y);
+          particlesMesh.rotation.x +=
+            0.05 * (mouseY - particlesMesh.rotation.x);
+          linesMesh.rotation.y += 0.05 * (mouseX - linesMesh.rotation.y);
+          linesMesh.rotation.x += 0.05 * (mouseY - linesMesh.rotation.x);
+
+          renderer.render(scene, camera);
+        }
+
+        animate();
+
+        // Resize Handler
+        window.addEventListener("resize", () => {
+          camera.aspect = window.innerWidth / window.innerHeight;
+          camera.updateProjectionMatrix();
+          renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+      });
+    </script>
+  </body>
+</html>

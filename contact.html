@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Lionix LLP Portal</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/global.css" />
+
+    <!-- Tailwind Configuration -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ['"Plus Jakarta Sans"', "sans-serif"] },
+            colors: {
+              lionix: {
+                50: "#eff6ff",
+                100: "#dbeafe",
+                400: "#60a5fa",
+                500: "#3b82f6",
+                600: "#2563eb",
+                700: "#1d4ed8",
+                800: "#1e40af",
+                900: "#1e3a8a",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen"
+  >
+    <div id="navbar"></div>
+
+    <main class="flex-grow pt-32 pb-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 animate-fade-in-up">
+          <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
+            Get In Touch
+          </h2>
+          <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+            Have a project in mind, or need support with your enterprise
+            systems? Drop us a message and our team will get back to you
+            shortly.
+          </p>
+          <div class="w-24 h-1.5 bg-lionix-500 mx-auto rounded-full mt-8"></div>
+        </div>
+
+        <div
+          class="max-w-3xl mx-auto bg-white rounded-[2.5rem] shadow-2xl p-8 md:p-14 border border-slate-100 animate-fade-in-up"
+          style="animation-delay: 0.1s"
+        >
+          <form id="contact-form" onsubmit="handleContactSubmit(event)">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <label class="block text-sm font-bold mb-2 text-slate-700"
+                  >Full Name</label
+                >
+                <div class="relative">
+                  <i
+                    class="fas fa-user absolute left-4 top-4 text-slate-400"
+                  ></i>
+                  <input
+                    type="text"
+                    class="w-full pl-11 p-3.5 rounded-2xl border border-slate-200 focus:ring-4 focus:ring-lionix-500/20 focus:border-lionix-500 outline-none transition bg-slate-50 focus:bg-white"
+                    placeholder="John Doe"
+                    required
+                  />
+                </div>
+              </div>
+              <div>
+                <label class="block text-sm font-bold mb-2 text-slate-700"
+                  >Email Address</label
+                >
+                <div class="relative">
+                  <i
+                    class="fas fa-envelope absolute left-4 top-4 text-slate-400"
+                  ></i>
+                  <input
+                    type="email"
+                    class="w-full pl-11 p-3.5 rounded-2xl border border-slate-200 focus:ring-4 focus:ring-lionix-500/20 focus:border-lionix-500 outline-none transition bg-slate-50 focus:bg-white"
+                    placeholder="john@company.com"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="mb-6">
+              <label class="block text-sm font-bold mb-2 text-slate-700"
+                >Subject</label
+              >
+              <div class="relative">
+                <i class="fas fa-tag absolute left-4 top-4 text-slate-400"></i>
+                <input
+                  type="text"
+                  class="w-full pl-11 p-3.5 rounded-2xl border border-slate-200 focus:ring-4 focus:ring-lionix-500/20 focus:border-lionix-500 outline-none transition bg-slate-50 focus:bg-white"
+                  placeholder="How can we help you?"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="mb-8">
+              <label class="block text-sm font-bold mb-2 text-slate-700"
+                >Message</label
+              >
+              <textarea
+                class="w-full p-4 rounded-2xl border border-slate-200 focus:ring-4 focus:ring-lionix-500/20 focus:border-lionix-500 outline-none transition bg-slate-50 focus:bg-white h-40 resize-y"
+                placeholder="Tell us about your project or inquiry..."
+                required
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full bg-lionix-600 text-white font-bold py-4 rounded-2xl hover:bg-lionix-700 transition shadow-lg shadow-lionix-500/30 flex justify-center items-center group"
+            >
+              Send Message
+              <i
+                class="fas fa-paper-plane ml-3 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
+              ></i>
+            </button>
+          </form>
+        </div>
+
+        <!-- Quick Contact Info Cards below the form -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-16 max-w-5xl mx-auto animate-fade-in-up"
+          style="animation-delay: 0.2s"
+        >
+          <div
+            class="bg-white p-6 rounded-2xl border border-slate-100 text-center shadow-sm hover:shadow-md transition"
+          >
+            <div
+              class="w-12 h-12 bg-lionix-50 text-lionix-600 rounded-full flex items-center justify-center text-xl mx-auto mb-4"
+            >
+              <i class="fas fa-phone"></i>
+            </div>
+            <h4 class="font-bold text-slate-800 mb-1">Call Us</h4>
+            <p class="text-sm text-slate-500">+91 80 1234 5678</p>
+          </div>
+          <div
+            class="bg-white p-6 rounded-2xl border border-slate-100 text-center shadow-sm hover:shadow-md transition"
+          >
+            <div
+              class="w-12 h-12 bg-lionix-50 text-lionix-600 rounded-full flex items-center justify-center text-xl mx-auto mb-4"
+            >
+              <i class="fas fa-envelope"></i>
+            </div>
+            <h4 class="font-bold text-slate-800 mb-1">Email Us</h4>
+            <p class="text-sm text-slate-500">contact@lionix.com</p>
+          </div>
+          <div
+            class="bg-white p-6 rounded-2xl border border-slate-100 text-center shadow-sm hover:shadow-md transition cursor-pointer"
+            onclick="window.openChatModal()"
+          >
+            <div
+              class="w-12 h-12 bg-lionix-50 text-lionix-600 rounded-full flex items-center justify-center text-xl mx-auto mb-4"
+            >
+              <i class="fas fa-comments"></i>
+            </div>
+            <h4 class="font-bold text-slate-800 mb-1">Live Chat</h4>
+            <p class="text-sm text-slate-500">Available 24/7</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="js/navbar.js"></script>
+    <script>
+      function handleContactSubmit(e) {
+        e.preventDefault();
+        alert(
+          "Thank you for reaching out! Your message has been sent successfully. Our team will contact you within 24 hours.",
+        );
+        e.target.reset(); // Clears the form after submission
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services - Lionix LLP Portal</title>
+
+    <!-- External Fonts and Icons -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Local CSS Files -->
+    <link rel="stylesheet" href="css/global.css" />
+
+    <!-- Tailwind Configuration -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ['"Plus Jakarta Sans"', "sans-serif"] },
+            colors: {
+              lionix: {
+                50: "#eff6ff",
+                100: "#dbeafe",
+                400: "#60a5fa",
+                500: "#3b82f6",
+                600: "#2563eb",
+                700: "#1d4ed8",
+                800: "#1e40af",
+                900: "#1e3a8a",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen"
+  >
+    <!-- Navbar Container -->
+    <div id="navbar"></div>
+
+    <!-- Main Content -->
+    <main class="flex-grow pt-32 pb-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 animate-fade-in-up">
+          <h2
+            class="text-4xl font-bold text-slate-900 mb-4"
+            id="services-title"
+          >
+            Our Capabilities
+          </h2>
+          <p class="text-lg text-slate-600" id="services-subtitle">
+            Discover our comprehensive suite of solutions.
+          </p>
+          <div class="w-24 h-1 bg-lionix-500 mx-auto rounded-full mt-6"></div>
+        </div>
+
+        <!-- Public Services Grid (Hidden if logged in) -->
+        <div
+          id="services-public"
+          class="grid grid-cols-1 md:grid-cols-3 gap-8 animate-fade-in-up"
+          style="animation-delay: 0.1s"
+        >
+          <div
+            class="bg-white p-8 rounded-3xl shadow-xl hover:shadow-2xl transition-all border border-slate-100 group transform hover:-translate-y-2"
+          >
+            <div
+              class="w-16 h-16 bg-lionix-50 text-lionix-600 rounded-2xl flex items-center justify-center text-3xl mb-8 group-hover:bg-lionix-500 group-hover:text-white transition-colors duration-300"
+            >
+              <i class="fas fa-network-wired"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-slate-800">Custom ERP</h3>
+            <p class="text-slate-600 leading-relaxed">
+              End-to-end resource planning systems tailored for massive scale
+              and complexity. Build the backbone of your enterprise.
+            </p>
+          </div>
+          <div
+            class="bg-white p-8 rounded-3xl shadow-xl hover:shadow-2xl transition-all border border-slate-100 group transform hover:-translate-y-2"
+          >
+            <div
+              class="w-16 h-16 bg-lionix-50 text-lionix-600 rounded-2xl flex items-center justify-center text-3xl mb-8 group-hover:bg-lionix-500 group-hover:text-white transition-colors duration-300"
+            >
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-slate-800">
+              Secure Infrastructure
+            </h3>
+            <p class="text-slate-600 leading-relaxed">
+              Bank-grade security implementations protecting your most valuable
+              organizational data and cloud assets.
+            </p>
+          </div>
+          <div
+            class="bg-white p-8 rounded-3xl shadow-xl hover:shadow-2xl transition-all border border-slate-100 group transform hover:-translate-y-2"
+          >
+            <div
+              class="w-16 h-16 bg-lionix-50 text-lionix-600 rounded-2xl flex items-center justify-center text-3xl mb-8 group-hover:bg-lionix-500 group-hover:text-white transition-colors duration-300"
+            >
+              <i class="fas fa-users-cog"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-slate-800">
+              Workforce Management
+            </h3>
+            <p class="text-slate-600 leading-relaxed">
+              Streamline attendance, payroll, and HR processes with our
+              intelligent automation and self-service portals.
+            </p>
+          </div>
+        </div>
+
+        <!-- Internal Apps Grid (Shown when logged in) -->
+        <div
+          id="services-internal"
+          class="hidden grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 animate-fade-in-up"
+          style="animation-delay: 0.1s"
+        >
+          <!-- Populated via JS based on role -->
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer Container -->
+    <div id="footer"></div>
+
+    <!-- Local JS Files -->
+    <script src="js/navbar.js"></script>
+    <script src="js/services.js"></script>
+  </body>
+</html>

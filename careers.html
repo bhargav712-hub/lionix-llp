@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Careers - Lionix LLP Portal</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/global.css" />
+
+    <!-- Tailwind Configuration -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ['"Plus Jakarta Sans"', "sans-serif"] },
+            colors: {
+              lionix: {
+                50: "#eff6ff",
+                100: "#dbeafe",
+                400: "#60a5fa",
+                500: "#3b82f6",
+                600: "#2563eb",
+                700: "#1d4ed8",
+                800: "#1e40af",
+                900: "#1e3a8a",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-white text-slate-800 font-sans antialiased flex flex-col min-h-screen"
+  >
+    <div id="navbar"></div>
+
+    <main class="flex-grow pt-32 pb-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="animate-fade-in-up">
+          <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
+            Join the Lion's Den
+          </h2>
+          <p
+            class="text-xl text-slate-600 mb-12 max-w-3xl mx-auto leading-relaxed"
+          >
+            We are actively looking for brilliant minds in Bangalore and
+            remotely to build the future of enterprise software.
+          </p>
+          <div
+            class="w-24 h-1.5 bg-lionix-500 mx-auto rounded-full mb-16"
+          ></div>
+        </div>
+
+        <div
+          class="text-left max-w-4xl mx-auto space-y-6 animate-fade-in-up"
+          style="animation-delay: 0.1s"
+        >
+          <!-- Job Cards -->
+          <div
+            class="flex flex-col md:flex-row justify-between items-center p-8 bg-slate-50 border border-slate-200 rounded-3xl hover:border-lionix-400 hover:shadow-xl transition transform hover:-translate-y-1 group"
+          >
+            <div>
+              <h3
+                class="text-2xl font-bold text-slate-800 group-hover:text-lionix-600 transition"
+              >
+                Senior Frontend Engineer
+              </h3>
+              <div
+                class="text-slate-500 mt-3 space-x-6 flex items-center font-medium"
+              >
+                <span
+                  ><i class="fas fa-map-marker-alt text-lionix-500 mr-2"></i>
+                  Bangalore, IN</span
+                >
+                <span
+                  ><i class="fas fa-briefcase text-lionix-500 mr-2"></i>
+                  Full-time</span
+                >
+              </div>
+            </div>
+            <button
+              onclick="applyJob('Senior Frontend Engineer')"
+              class="mt-6 md:mt-0 px-8 py-3 bg-lionix-600 text-white rounded-full font-bold hover:bg-lionix-700 transition shadow-lg"
+            >
+              Apply Now
+            </button>
+          </div>
+
+          <div
+            class="flex flex-col md:flex-row justify-between items-center p-8 bg-slate-50 border border-slate-200 rounded-3xl hover:border-lionix-400 hover:shadow-xl transition transform hover:-translate-y-1 group"
+          >
+            <div>
+              <h3
+                class="text-2xl font-bold text-slate-800 group-hover:text-lionix-600 transition"
+              >
+                ERP Solutions Architect
+              </h3>
+              <div
+                class="text-slate-500 mt-3 space-x-6 flex items-center font-medium"
+              >
+                <span
+                  ><i class="fas fa-map-marker-alt text-lionix-500 mr-2"></i>
+                  Bangalore, IN</span
+                >
+                <span
+                  ><i class="fas fa-briefcase text-lionix-500 mr-2"></i>
+                  Full-time</span
+                >
+              </div>
+            </div>
+            <button
+              onclick="applyJob('ERP Solutions Architect')"
+              class="mt-6 md:mt-0 px-8 py-3 bg-lionix-600 text-white rounded-full font-bold hover:bg-lionix-700 transition shadow-lg"
+            >
+              Apply Now
+            </button>
+          </div>
+
+          <div
+            class="flex flex-col md:flex-row justify-between items-center p-8 bg-slate-50 border border-slate-200 rounded-3xl hover:border-lionix-400 hover:shadow-xl transition transform hover:-translate-y-1 group"
+          >
+            <div>
+              <h3
+                class="text-2xl font-bold text-slate-800 group-hover:text-lionix-600 transition"
+              >
+                Backend Developer (Node.js)
+              </h3>
+              <div
+                class="text-slate-500 mt-3 space-x-6 flex items-center font-medium"
+              >
+                <span
+                  ><i class="fas fa-map-marker-alt text-lionix-500 mr-2"></i>
+                  Remote</span
+                >
+                <span
+                  ><i class="fas fa-briefcase text-lionix-500 mr-2"></i>
+                  Full-time</span
+                >
+              </div>
+            </div>
+            <button
+              onclick="applyJob('Backend Developer (Node.js)')"
+              class="mt-6 md:mt-0 px-8 py-3 bg-lionix-600 text-white rounded-full font-bold hover:bg-lionix-700 transition shadow-lg"
+            >
+              Apply Now
+            </button>
+          </div>
+
+          <div
+            class="flex flex-col md:flex-row justify-between items-center p-8 bg-slate-50 border border-slate-200 rounded-3xl hover:border-lionix-400 hover:shadow-xl transition transform hover:-translate-y-1 group"
+          >
+            <div>
+              <h3
+                class="text-2xl font-bold text-slate-800 group-hover:text-lionix-600 transition"
+              >
+                Product Manager
+              </h3>
+              <div
+                class="text-slate-500 mt-3 space-x-6 flex items-center font-medium"
+              >
+                <span
+                  ><i class="fas fa-map-marker-alt text-lionix-500 mr-2"></i>
+                  Bangalore, IN</span
+                >
+                <span
+                  ><i class="fas fa-briefcase text-lionix-500 mr-2"></i>
+                  Full-time</span
+                >
+              </div>
+            </div>
+            <button
+              onclick="applyJob('Product Manager')"
+              class="mt-6 md:mt-0 px-8 py-3 bg-lionix-600 text-white rounded-full font-bold hover:bg-lionix-700 transition shadow-lg"
+            >
+              Apply Now
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="mt-16 text-slate-500 bg-slate-50 p-6 rounded-2xl max-w-2xl mx-auto border border-slate-200 animate-fade-in-up"
+          style="animation-delay: 0.2s"
+        >
+          <i class="fas fa-info-circle text-lionix-500 text-xl mb-2 block"></i>
+          Already applied?
+          <a
+            href="login.html"
+            class="text-lionix-600 font-bold hover:underline transition ml-1"
+            >Log in to the Guest Portal</a
+          >
+          to check your application status.
+        </div>
+      </div>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="js/navbar.js"></script>
+    <script>
+      // Page specific logic
+      function applyJob(role) {
+        alert(
+          `Application process for ${role} initiated! Please login as a Guest to complete your profile and track the status.`,
+        );
+        window.location.href = "login.html";
+      }
+    </script>
+  </body>
+</html>
